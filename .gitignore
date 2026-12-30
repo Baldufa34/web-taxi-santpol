@@ -1,0 +1,4 @@
+node_modules/
+public/
+.prerender.mjs
+.DS_Store
